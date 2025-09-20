@@ -1,0 +1,53 @@
+<!-- payment.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doge Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="payment-card">
+            <div class="logo-section">
+                <img src="images/doge.png" alt="Doge" class="doge-logo">
+            </div>
+            <div class="message-section">
+                <h1 id="payment-message">Send Some Doge! Much Wow!</h1>
+            </div>
+            <div class="qr-section">
+                <div class="qr-wrapper">
+                    <div id="qr-container">
+                        <div class="qr-placeholder">
+                            <span>QR Code will appear here</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="address-section">
+                    <div class="address-display">
+                        <span id="address-text">Enter a valid Dogecoin address</span>
+                    </div>
+                    <button id="copy-btn" class="copy-btn" disabled>
+                        <span>Copy Address</span>
+                        <svg class="copy-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="status-section">
+                <div id="status-message" class="status-message hidden">
+                    <span id="status-text"></span>
+                </div>
+            </div>
+            <div class="link-section">
+                <a href="index.html" class="back-link">Create your own payment page</a>
+            </div>
+        </div>
+    </div>
+    <!-- QR Code Library from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/payment.js"></script>
+</body>
+</html>

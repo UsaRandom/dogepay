@@ -1,0 +1,39 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doge Payment Creator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="creator-card">
+            <div class="logo-section">
+                <img src="images/doge.png" alt="Doge" class="doge-logo">
+            </div>
+            <div class="message-section">
+                <h1>Wow! Create Your Doge Payment Page</h1>
+            </div>
+            <form id="creator-form">
+                <div class="input-section">
+                    <label for="address">Dogecoin Address (starts with D):</label>
+                    <input type="text" id="address" class="address-input" placeholder="Enter a valid Dogecoin address..." required>
+                </div>
+                <div class="input-section">
+                    <label for="msg">Message:</label>
+                    <textarea id="msg" rows="3" placeholder="Enter your payment message..." required></textarea>
+                </div>
+                <button type="submit" class="create-btn" id="create-btn">Create Payment Page</button>
+            </form>
+            <div class="status-section">
+                <div id="status-message" class="status-message hidden">
+                    <span id="status-text"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/index.js"></script>
+</body>
+</html>
